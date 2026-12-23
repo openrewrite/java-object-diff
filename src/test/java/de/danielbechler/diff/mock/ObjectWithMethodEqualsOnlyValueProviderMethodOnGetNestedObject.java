@@ -21,7 +21,7 @@ import de.danielbechler.diff.introspection.ObjectDiffProperty;
 public class ObjectWithMethodEqualsOnlyValueProviderMethodOnGetNestedObject extends ObjectWithNestedObject
 {
 	public ObjectWithMethodEqualsOnlyValueProviderMethodOnGetNestedObject(final String id,
-																		  final ObjectWithNestedObject object)
+			final ObjectWithNestedObject object)
 	{
 		super(id);
 		setObject(object);

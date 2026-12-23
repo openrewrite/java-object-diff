@@ -38,11 +38,11 @@ class DefaultNodeQueryService implements NodeQueryService
 	private final PrimitiveDefaultValueModeResolver primitiveDefaultValueModeResolver;
 
 	public DefaultNodeQueryService(final CategoryResolver categoryResolver,
-								   final IsIntrospectableResolver introspectableResolver,
-								   final IsIgnoredResolver ignoredResolver,
-								   final IsReturnableResolver returnableResolver,
-								   final ComparisonStrategyResolver comparisonStrategyResolver,
-								   final PrimitiveDefaultValueModeResolver primitiveDefaultValueModeResolver)
+			final IsIntrospectableResolver introspectableResolver,
+			final IsIgnoredResolver ignoredResolver,
+			final IsReturnableResolver returnableResolver,
+			final ComparisonStrategyResolver comparisonStrategyResolver,
+			final PrimitiveDefaultValueModeResolver primitiveDefaultValueModeResolver)
 	{
 		this.categoryResolver = categoryResolver;
 		this.introspectableResolver = introspectableResolver;

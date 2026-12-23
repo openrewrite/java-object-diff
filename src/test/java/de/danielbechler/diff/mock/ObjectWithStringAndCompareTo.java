@@ -43,7 +43,7 @@ public class ObjectWithStringAndCompareTo implements Comparable<ObjectWithString
 		this.value = value;
 	}
 
-    public int compareTo(ObjectWithStringAndCompareTo objectWithStringAndCompareTo) {
-        return this.value.compareTo(objectWithStringAndCompareTo.value);
-    }
+	public int compareTo(ObjectWithStringAndCompareTo objectWithStringAndCompareTo) {
+		return this.value.compareTo(objectWithStringAndCompareTo.value);
+	}
 }

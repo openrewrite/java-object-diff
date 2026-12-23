@@ -74,13 +74,13 @@ public class StandardIntrospector implements de.danielbechler.diff.introspection
 	private static boolean shouldSkip(final PropertyDescriptor descriptor)
 	{
 		if (descriptor.getName().equals("class")) // Java & Groovy
-		{
-			return true;
-		}
+			{
+				return true;
+			}
 		if (descriptor.getName().equals("metaClass")) // Groovy
-		{
-			return true;
-		}
+			{
+				return true;
+			}
 		if (descriptor.getReadMethod() == null)
 		{
 			return true;

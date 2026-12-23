@@ -42,10 +42,10 @@ public final class BeanDiffer implements Differ
 	private final TypeInfoResolver typeInfoResolver;
 
 	public BeanDiffer(final DifferDispatcher differDispatcher,
-					  final IsIntrospectableResolver introspectableResolver,
-					  final IsReturnableResolver returnableResolver,
-					  final ComparisonStrategyResolver comparisonStrategyResolver,
-					  final TypeInfoResolver typeInfoResolver)
+			final IsIntrospectableResolver introspectableResolver,
+			final IsReturnableResolver returnableResolver,
+			final ComparisonStrategyResolver comparisonStrategyResolver,
+			final TypeInfoResolver typeInfoResolver)
 	{
 		Assert.notNull(differDispatcher, "differDispatcher");
 		this.differDispatcher = differDispatcher;

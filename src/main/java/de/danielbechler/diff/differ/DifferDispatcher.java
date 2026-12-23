@@ -51,12 +51,12 @@ public class DifferDispatcher
 	private static final ThreadLocal<CircularReferenceDetector> baseThreadLocal = new ThreadLocal<CircularReferenceDetector>();
 
 	public DifferDispatcher(final DifferProvider differProvider,
-							final CircularReferenceDetectorFactory circularReferenceDetectorFactory,
-							final CircularReferenceExceptionHandler circularReferenceExceptionHandler,
-							final IsIgnoredResolver ignoredResolver,
-							final IsReturnableResolver returnableResolver,
-							final PropertyAccessExceptionHandlerResolver propertyAccessExceptionHandlerResolver,
-							final CategoryResolver categoryResolver)
+			final CircularReferenceDetectorFactory circularReferenceDetectorFactory,
+			final CircularReferenceExceptionHandler circularReferenceExceptionHandler,
+			final IsIgnoredResolver ignoredResolver,
+			final IsReturnableResolver returnableResolver,
+			final PropertyAccessExceptionHandlerResolver propertyAccessExceptionHandlerResolver,
+			final CategoryResolver categoryResolver)
 	{
 		Assert.notNull(differProvider, "differFactory");
 		this.differProvider = differProvider;
@@ -93,8 +93,8 @@ public class DifferDispatcher
 	 * @return A node representing the difference between the given {@link Instances}.
 	 */
 	public DiffNode dispatch(final DiffNode parentNode,
-							 final Instances parentInstances,
-							 final Accessor accessor)
+			final Instances parentInstances,
+			final Accessor accessor)
 	{
 		Assert.notNull(parentInstances, "parentInstances");
 		Assert.notNull(accessor, "accessor");
@@ -158,7 +158,7 @@ public class DifferDispatcher
 	}
 
 	private DiffNode compareWithCircularReferenceTracking(final DiffNode parentNode,
-														  final Instances instances)
+			final Instances instances)
 	{
 		DiffNode node = null;
 		try
@@ -257,8 +257,8 @@ public class DifferDispatcher
 	}
 
 	private static DiffNode newCircularNode(final DiffNode parentNode,
-											final Instances instances,
-											final NodePath circleStartPath)
+			final Instances instances,
+			final NodePath circleStartPath)
 	{
 		final DiffNode node = new DiffNode(parentNode, instances.getSourceAccessor(), instances.getType());
 		node.setState(DiffNode.State.CIRCULAR);

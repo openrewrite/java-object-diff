@@ -77,9 +77,9 @@ public class Assert
 	public static void hasText(final String value, final String name) throws IllegalArgumentException
 	{
 		if (Strings.isEmpty(name)) // Yo dawg, I heard you like assertions, so I put an assertion in your assertion
-		{
-			throw new IllegalArgumentException("'name' must not be null or empty");
-		}
+			{
+				throw new IllegalArgumentException("'name' must not be null or empty");
+			}
 		if (Strings.isEmpty(value))
 		{
 			throw new IllegalArgumentException("'" + name + "' must not be null or empty");

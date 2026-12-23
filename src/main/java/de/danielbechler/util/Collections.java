@@ -86,7 +86,7 @@ public class Collections
 //	}
 
 	public static <T> Collection<? extends T> filteredCopyOf(final Collection<? extends T> source,
-															 final Collection<? extends T> filter)
+			final Collection<? extends T> filter)
 	{
 		final Collection<T> copy;
 		if (source != null)
