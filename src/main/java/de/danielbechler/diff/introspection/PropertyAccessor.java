@@ -221,7 +221,7 @@ public class PropertyAccessor implements PropertyAwareAccessor
 	}
 
 	private static boolean tryToReplaceCollectionContent(final Collection<Object> target,
-														 final Collection<Object> value)
+			final Collection<Object> value)
 	{
 		if (target == null)
 		{
@@ -240,7 +240,7 @@ public class PropertyAccessor implements PropertyAwareAccessor
 	}
 
 	private static boolean tryToReplaceMapContent(final Map<Object, Object> target,
-												  final Map<Object, Object> value)
+			final Map<Object, Object> value)
 	{
 		if (target == null)
 		{

@@ -42,8 +42,8 @@ public final class CollectionDiffer implements Differ
 	private final IdentityStrategyResolver identityStrategyResolver;
 
 	public CollectionDiffer(final DifferDispatcher differDispatcher,
-							final ComparisonStrategyResolver comparisonStrategyResolver,
-							final IdentityStrategyResolver identityStrategyResolver)
+			final ComparisonStrategyResolver comparisonStrategyResolver,
+			final IdentityStrategyResolver identityStrategyResolver)
 	{
 		Assert.notNull(differDispatcher, "differDispatcher");
 		this.differDispatcher = differDispatcher;
@@ -100,7 +100,7 @@ public final class CollectionDiffer implements Differ
 	}
 
 	private static DiffNode newNode(final DiffNode parentNode,
-									final Instances collectionInstances)
+			final Instances collectionInstances)
 	{
 		final Accessor accessor = collectionInstances.getSourceAccessor();
 		final Class<?> type = collectionInstances.getType();
@@ -108,9 +108,9 @@ public final class CollectionDiffer implements Differ
 	}
 
 	private void compareItems(final DiffNode collectionNode,
-							  final Instances collectionInstances,
-							  final Iterable<?> items,
-							  final IdentityStrategy identityStrategy)
+			final Instances collectionInstances,
+			final Iterable<?> items,
+			final IdentityStrategy identityStrategy)
 	{
 		for (final Object item : items)
 		{
@@ -120,8 +120,8 @@ public final class CollectionDiffer implements Differ
 	}
 
 	private void compareInternally(final DiffNode collectionNode,
-								   final Instances collectionInstances,
-								   final IdentityStrategy identityStrategy)
+			final Instances collectionInstances,
+			final IdentityStrategy identityStrategy)
 	{
 		final Collection<?> working = collectionInstances.getWorking(Collection.class);
 		final Collection<?> base = collectionInstances.getBase(Collection.class);
@@ -141,8 +141,8 @@ public final class CollectionDiffer implements Differ
 	}
 
 	private static void compareUsingComparisonStrategy(final DiffNode collectionNode,
-													   final Instances collectionInstances,
-													   final ComparisonStrategy comparisonStrategy)
+			final Instances collectionInstances,
+			final ComparisonStrategy comparisonStrategy)
 	{
 		comparisonStrategy.compare(collectionNode,
 				collectionInstances.getType(),

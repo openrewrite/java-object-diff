@@ -64,7 +64,7 @@ public class ObjectWithCompareTo implements Comparable<ObjectWithCompareTo>
 		return this;
 	}
 
-    public int compareTo(ObjectWithCompareTo objectWithCompareTo) {
-        return this.key.compareTo(objectWithCompareTo.key);
-    }
+	public int compareTo(ObjectWithCompareTo objectWithCompareTo) {
+		return this.key.compareTo(objectWithCompareTo.key);
+	}
 }

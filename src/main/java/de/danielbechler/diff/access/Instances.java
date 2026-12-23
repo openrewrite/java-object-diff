@@ -34,9 +34,9 @@ public class Instances
 	private final Object fresh;
 
 	Instances(final Accessor sourceAccessor,
-			  final Object working,
-			  final Object base,
-			  final Object fresh)
+			final Object working,
+			final Object base,
+			final Object fresh)
 	{
 		Assert.notNull(sourceAccessor, "sourceAccessor");
 		this.sourceAccessor = sourceAccessor;
@@ -46,9 +46,9 @@ public class Instances
 	}
 
 	public static <T> Instances of(final Accessor sourceAccessor,
-								   final T working,
-								   final T base,
-								   final T fresh)
+			final T working,
+			final T base,
+			final T fresh)
 	{
 		return new Instances(sourceAccessor, working, base, fresh);
 	}

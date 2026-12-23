@@ -50,7 +50,7 @@ public class CollectionItemAccessor implements TypeAwareAccessor, Accessor
 	 * @param identityStrategy
 	 */
 	public CollectionItemAccessor(final Object referenceItem,
-								  final IdentityStrategy identityStrategy)
+			final IdentityStrategy identityStrategy)
 	{
 		Assert.notNull(identityStrategy, "identityStrategy");
 		this.referenceItem = referenceItem;

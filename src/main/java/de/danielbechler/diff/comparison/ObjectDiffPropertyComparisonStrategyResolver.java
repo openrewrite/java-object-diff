@@ -28,7 +28,7 @@ public class ObjectDiffPropertyComparisonStrategyResolver
 	public static final ObjectDiffPropertyComparisonStrategyResolver instance;
 
 	static
-	{
+		{
 		instance = new ObjectDiffPropertyComparisonStrategyResolver();
 	}
 
